@@ -1,0 +1,85 @@
+import type { CinematicOption } from '@/types'
+
+export const CAMERA_MOVES: CinematicOption[] = [
+  { value: 'static', label: 'Static', description: 'Camera locked in position' },
+  { value: 'push_in', label: 'Push In', description: 'Slow dolly toward the subject' },
+  { value: 'pull_out', label: 'Pull Out', description: 'Dolly away from the subject' },
+  { value: 'pan_left', label: 'Pan Left', description: 'Horizontal sweep to the left' },
+  { value: 'pan_right', label: 'Pan Right', description: 'Horizontal sweep to the right' },
+  { value: 'tilt_up', label: 'Tilt Up', description: 'Camera tilts upward' },
+  { value: 'tilt_down', label: 'Tilt Down', description: 'Camera tilts downward' },
+  { value: 'arc_shot', label: 'Arc Shot', description: 'Camera orbits around the subject' },
+  { value: 'tracking', label: 'Tracking Shot', description: 'Camera follows the subject laterally' },
+  { value: 'crane_up', label: 'Crane Up', description: 'Camera rises vertically' },
+  { value: 'crane_down', label: 'Crane Down', description: 'Camera descends vertically' },
+  { value: 'handheld', label: 'Handheld', description: 'Natural, slightly shaky movement' },
+  { value: 'steadicam', label: 'Steadicam', description: 'Smooth floating movement' },
+  { value: 'whip_pan', label: 'Whip Pan', description: 'Fast horizontal snap between subjects' },
+  { value: 'zoom_in', label: 'Zoom In', description: 'Optical zoom toward the subject' },
+  { value: 'zoom_out', label: 'Zoom Out', description: 'Optical zoom away from the subject' },
+  { value: 'drone_overhead', label: 'Drone Overhead', description: 'Aerial top-down perspective' },
+  { value: 'vertigo_effect', label: 'Vertigo Effect', description: 'Dolly zoom (Hitchcock effect)' },
+]
+
+export const SHOT_TYPES: CinematicOption[] = [
+  { value: 'extreme_close_up', label: 'Extreme Close-Up', description: 'Eyes or specific detail only' },
+  { value: 'close_up', label: 'Close-Up', description: 'Face fills the frame' },
+  { value: 'medium_close_up', label: 'Medium Close-Up', description: 'Head and shoulders' },
+  { value: 'medium_shot', label: 'Medium Shot', description: 'Waist up' },
+  { value: 'medium_wide', label: 'Medium Wide', description: 'Knees up with some environment' },
+  { value: 'wide_shot', label: 'Wide Shot', description: 'Full body with environment' },
+  { value: 'extreme_wide', label: 'Extreme Wide', description: 'Small figure in vast landscape' },
+  { value: 'over_shoulder', label: 'Over the Shoulder', description: 'POV from behind one subject' },
+  { value: 'birds_eye', label: "Bird's Eye", description: 'Directly above looking down' },
+  { value: 'worms_eye', label: "Worm's Eye", description: 'Ground level looking up' },
+  { value: 'dutch_angle', label: 'Dutch Angle', description: 'Tilted frame for unease' },
+  { value: 'pov', label: 'POV Shot', description: 'First-person perspective' },
+]
+
+export const LIGHTING_STYLES: CinematicOption[] = [
+  { value: 'natural', label: 'Natural Light', description: 'Soft, ambient daylight' },
+  { value: 'golden_hour', label: 'Golden Hour', description: 'Warm orange sunset tones' },
+  { value: 'blue_hour', label: 'Blue Hour', description: 'Cool twilight tones' },
+  { value: 'chiaroscuro', label: 'Chiaroscuro', description: 'Dramatic light/dark contrast' },
+  { value: 'rembrandt', label: 'Rembrandt', description: 'Triangle of light on cheek' },
+  { value: 'high_key', label: 'High Key', description: 'Bright, minimal shadows' },
+  { value: 'low_key', label: 'Low Key', description: 'Dark, deep shadows' },
+  { value: 'neon', label: 'Neon', description: 'Colorful artificial glow' },
+  { value: 'volumetric', label: 'Volumetric', description: 'Light rays through fog/dust' },
+  { value: 'silhouette', label: 'Silhouette', description: 'Backlit, subject in shadow' },
+  { value: 'overcast', label: 'Overcast', description: 'Soft, diffused, even lighting' },
+  { value: 'practical', label: 'Practical Lights', description: 'In-scene light sources visible' },
+  { value: 'moonlight', label: 'Moonlight', description: 'Cool, blue-silver night light' },
+]
+
+export const MOODS: CinematicOption[] = [
+  { value: 'epic', label: 'Epic', description: 'Grand, awe-inspiring' },
+  { value: 'intimate', label: 'Intimate', description: 'Close, personal, emotional' },
+  { value: 'tense', label: 'Tense', description: 'Suspenseful, uneasy' },
+  { value: 'melancholic', label: 'Melancholic', description: 'Sad, nostalgic' },
+  { value: 'joyful', label: 'Joyful', description: 'Happy, energetic' },
+  { value: 'mysterious', label: 'Mysterious', description: 'Enigmatic, intriguing' },
+  { value: 'serene', label: 'Serene', description: 'Peaceful, calm' },
+  { value: 'chaotic', label: 'Chaotic', description: 'Frantic, disordered' },
+  { value: 'romantic', label: 'Romantic', description: 'Warm, loving' },
+  { value: 'horror', label: 'Horror', description: 'Dread, fear' },
+  { value: 'dreamy', label: 'Dreamy', description: 'Surreal, ethereal' },
+  { value: 'gritty', label: 'Gritty', description: 'Raw, realistic, unpolished' },
+]
+
+export const ENVIRONMENTS: CinematicOption[] = [
+  { value: 'urban_street', label: 'Urban Street', description: 'City streets, buildings' },
+  { value: 'forest', label: 'Forest', description: 'Dense trees, natural paths' },
+  { value: 'desert', label: 'Desert', description: 'Arid, sandy landscape' },
+  { value: 'ocean', label: 'Ocean', description: 'Sea, waves, horizon' },
+  { value: 'mountains', label: 'Mountains', description: 'Peaks, valleys, altitude' },
+  { value: 'interior_modern', label: 'Modern Interior', description: 'Clean, contemporary room' },
+  { value: 'interior_vintage', label: 'Vintage Interior', description: 'Period-specific room decor' },
+  { value: 'studio', label: 'Studio', description: 'Controlled backdrop' },
+  { value: 'rooftop', label: 'Rooftop', description: 'Urban skyline backdrop' },
+  { value: 'underwater', label: 'Underwater', description: 'Subaquatic environment' },
+  { value: 'space', label: 'Space', description: 'Stars, planets, zero gravity' },
+  { value: 'rain', label: 'Rainy Scene', description: 'Wet streets, falling rain' },
+  { value: 'snow', label: 'Snowy Scene', description: 'Winter, snow-covered landscape' },
+  { value: 'fog', label: 'Foggy Scene', description: 'Dense mist, low visibility' },
+]
